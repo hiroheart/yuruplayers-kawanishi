@@ -1,3 +1,0 @@
-# 掲載しない人や記事を1行に1つ書きます（# より後ろは無視されます）。
-# 人: note ID（例: example_id）、プロフィールのURL、または独自ドメイン
-# 記事: 記事のURL（例: https://note.com/example_id/n/nxxxxxxxx）
