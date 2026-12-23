@@ -4,13 +4,20 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>かわにしらへんのゆるプレーヤーs｜つながりポータル</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
+  <a class="logo" href="https://5a9efb66-e6e2-41a7-b5d9-6d1e35623db7.vip.gensparksite.com/" target="_blank" rel="noopener"><img src="logo.jpg" alt="まちAi部"></a>
   <h1>かわにしらへんのゆるプレーヤーs <small>つながりポータル（試作版）</small></h1>
   <a id="magazine" target="_blank" rel="noopener">noteで読む →</a>
 </header>
+<div class="hero">
+  <span class="badge">川西市界隈のnoteマガジン</span>
+  <p>まちの人の「ログ」をたどる<br><span class="grad">さがす、知る、つながる場</span></p>
+</div>
 <nav id="tabs">
   <button data-tab="list" class="on">記事をさがす</button>
   <button data-tab="people">人と人</button>
@@ -41,6 +48,8 @@
   <label><input type="checkbox" id="all-tags"> 1人だけが使っているタグも表示</label>
   <div class="graph"><svg></svg><aside></aside></div>
 </main>
+
+<footer>制作：<a href="https://5a9efb66-e6e2-41a7-b5d9-6d1e35623db7.vip.gensparksite.com/" target="_blank" rel="noopener">まちAi部</a></footer>
 
 <script src="data.js"></script>
 <script src="app.js"></script>
