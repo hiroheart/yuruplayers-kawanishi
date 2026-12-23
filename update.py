@@ -16,7 +16,6 @@ from pathlib import Path
 
 MAGAZINE = "https://note.com/hiroheart/m/m86a3d97d435b"
 OUT = Path(__file__).with_name("data.js")
-MEMBERS = Path(__file__).with_name("members.txt")
 PREFIX = "window.DATA = "
 AREAS = ["川西", "池田", "猪名川", "宝塚", "箕面", "伊丹", "豊中", "能勢", "北摂"]
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
@@ -67,14 +66,6 @@ def urlname(url):
     return urllib.parse.urlparse(url).path.strip("/").split("/")[0]
 
 
-def load_members():
-    lines = MEMBERS.read_text(encoding="utf-8-sig").splitlines() if MEMBERS.exists() else []
-    members = {line.split("#")[0].strip() for line in lines} - {""}
-    if not members:
-        raise SystemExit("members.txt にメンバーがありません。data.js は変更しません。")
-    return members
-
-
 def child(item, name):
     return next((c.text or "" for c in item if c.tag.split("}")[-1] == name), "")
 
@@ -89,13 +80,9 @@ def main():
     if not items:
         raise SystemExit("RSSに記事がありません。data.js は変更しません。")
 
-    members = load_members()
     failed = 0
     for item in items:
         url = child(item, "link")
-        # メンバー以外（独自ドメインのnoteを含む）は取り込まない
-        if urllib.parse.urlparse(url).netloc != "note.com" or urlname(url) not in members:
-            continue
         if url in old and not old[url].get("partial"):
             continue
         time.sleep(1.5)
@@ -110,8 +97,14 @@ def main():
             print(f"partial {url}: {e}")
             page, partial = Article(), True
             failed += 1
-        author = urlname(url)
-        author_url = f"https://note.com/{author}"
+        # 独自ドメインのnoteはドメイン名を執筆者のIDにする
+        parsed = urllib.parse.urlparse(url)
+        if parsed.netloc == "note.com":
+            author = urlname(url)
+            author_url = f"https://note.com/{author}"
+        else:
+            author = parsed.netloc
+            author_url = f"https://{author}"
         searchable = " ".join([child(item, "title"), *page.text, *page.tags])
         linked = {urlname(u) for u in page.links}
         old[url] = {
@@ -130,11 +123,7 @@ def main():
             "links": sorted(u for u in linked - {author, "embed", "hashtag", "m", "n", "info", ""} if re.fullmatch(r"\w+", u)),
         }
 
-    # 取得済みのデータもメンバーに絞り、メンバー以外へのリンクは消す
-    articles = [a for a in old.values() if a["author"] in members]
-    for a in articles:
-        a["links"] = [u for u in a["links"] if u in members]
-    articles.sort(key=lambda a: a["date"], reverse=True)
+    articles = sorted(old.values(), key=lambda a: a["date"], reverse=True)
     data = json.dumps({"magazine": MAGAZINE, "articles": articles}, ensure_ascii=False, indent=1)
     OUT.write_text(PREFIX + data + ";\n", encoding="utf-8")
     print(f"{len(articles)}件を保存（うち今回タグ未取得 {failed}件）")

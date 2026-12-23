@@ -212,5 +212,5 @@ $("#all-tags").addEventListener("change", () => draw(current));
 
 $("#magazine").href = magazine;
 const day = (a) => new Date(a.date).toLocaleDateString("ja-JP");
-$("#scope").textContent = `掲載中：${articles.length}記事・${people.size}人（${day(articles.at(-1))}〜${day(articles[0])}）。マガジンのメンバーの記事のうち、取り込んだ分です。`;
+$("#scope").textContent = `掲載中：${articles.length}記事・${people.size}人（${day(articles.at(-1))}〜${day(articles[0])}）。マガジンの全記事ではありません。`;
 renderList();
