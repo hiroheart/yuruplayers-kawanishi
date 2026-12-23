@@ -1,0 +1,31 @@
+name: 記事の自動更新
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"  # 6時間ごと（日本時間 3:17 / 9:17 / 15:17 / 21:17 ごろ）
+  workflow_dispatch:          # Actions タブから手動でも実行できる
+
+permissions:
+  contents: write   # data.js をコミットする
+  pages: write      # 公開サイトの再ビルドを依頼する
+
+concurrency:
+  group: update-data
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 update.py
+      - name: 新着があればコミットして公開
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet -- data.js && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "記事データを自動更新" data.js
+          git push
+          # GITHUB_TOKEN での push では Pages が自動で再ビルドされないため依頼する
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
