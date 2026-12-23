@@ -538,13 +538,25 @@ window.DATA = {
    "title": "防災士って何する人？ ～かわにし防災士の会の活動から見る地域防災～",
    "author": "note.jcomdolocal.jp",
    "authorUrl": "https://note.jcomdolocal.jp",
-   "partial": true,
+   "partial": false,
    "authorName": "J:COM地域取材ノート",
    "authorIcon": "https://assets.st-note.com/production/uploads/images/125559669/profile_a921c9274097df86a885c9d3f76ebc92.png?fit=bounds&format=jpeg&quality=85&width=330",
    "image": "https://assets.st-note.com/production/uploads/images/337124540/rectangle_large_type_2_edc9fbf240291323cb62c0dca61c02ee.jpeg?width=800",
    "date": "2026-11-24T12:00:00+09:00",
-   "tags": [],
-   "areas": [],
+   "tags": [
+    "毎日note",
+    "安心",
+    "安全",
+    "防災",
+    "関西",
+    "避難",
+    "防災士",
+    "川西市",
+    "専門家の力で減災"
+   ],
+   "areas": [
+    "川西"
+   ],
    "links": []
   },
   {
