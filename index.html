@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>かわにしらへんのゆるプレーヤーs｜つながりポータル</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>かわにしらへんのゆるプレーヤーs <small>つながりポータル（試作版）</small></h1>
+  <a id="magazine" target="_blank" rel="noopener">noteで読む →</a>
+</header>
+<nav id="tabs">
+  <button data-tab="list" class="on">記事をさがす</button>
+  <button data-tab="people">人と人</button>
+  <button data-tab="topics">人と地域・テーマ</button>
+</nav>
+<p id="scope"></p>
+
+<main id="list">
+  <div class="filters">
+    <input id="q" type="search" placeholder="キーワード（タイトル・執筆者・タグ）">
+    <select id="author"></select>
+    <select id="area"></select>
+    <select id="tag"></select>
+    <button id="reset">解除</button>
+  </div>
+  <p id="count"></p>
+  <div id="cards"></div>
+</main>
+
+<main id="people" hidden>
+  <p class="help">実線の矢印は「本文から相手の note へリンクした」つながり。点線は「同じテーマ（タグ）を2つ以上書いている」つながりです。丸を押すと詳しく表示します。</p>
+  <label><input type="checkbox" id="shared" checked> 点線（共通テーマ）を表示</label>
+  <div class="graph"><svg></svg><aside></aside></div>
+</main>
+
+<main id="topics" hidden>
+  <p class="help"><span class="dot person"></span>人 <span class="dot area"></span>地域 <span class="dot theme"></span>テーマ（タグ）。丸を押すと記事とタグページへのリンクを表示します。</p>
+  <label><input type="checkbox" id="all-tags"> 1人だけが使っているタグも表示</label>
+  <div class="graph"><svg></svg><aside></aside></div>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
