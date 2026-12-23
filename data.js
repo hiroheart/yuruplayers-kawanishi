@@ -2,31 +2,6 @@ window.DATA = {
  "magazine": "https://note.com/hiroheart/m/m86a3d97d435b",
  "articles": [
   {
-   "url": "https://note.com/kawa_matching/n/n3059714660ad",
-   "title": "マッチング事例【009】ボードゲーム体験会で、マッチング！",
-   "author": "kawa_matching",
-   "authorUrl": "https://note.com/kawa_matching",
-   "partial": false,
-   "authorName": "川西市地域人材マッチング",
-   "authorIcon": "https://assets.st-note.com/production/uploads/images/111732053/profile_db50637480be2082e8ae7e5292c76dca.png?fit=bounds&format=jpeg&quality=85&width=330",
-   "image": "https://assets.st-note.com/production/uploads/images/354257192/rectangle_large_type_2_d11d9cc14367444c5d57487194d4c419.jpeg?width=800",
-   "date": "2026-12-23T14:07:49+09:00",
-   "tags": [
-    "ボードゲーム",
-    "自治会",
-    "川西市",
-    "市民活動センター",
-    "地域人材"
-   ],
-   "areas": [
-    "川西",
-    "北摂"
-   ],
-   "links": [
-    "hiroheart"
-   ]
-  },
-  {
    "url": "https://note.com/kyuukyuutai/n/naec20471eb0b",
    "title": "川西市GCFのイベントに参加しました",
    "author": "kyuukyuutai",
@@ -162,9 +137,7 @@ window.DATA = {
     "街ぐるみの子育て"
    ],
    "areas": [],
-   "links": [
-    "newborn2018"
-   ]
+   "links": []
   },
   {
    "url": "https://note.com/nagichan2000/n/nb4bd33abd1c9",
@@ -399,30 +372,6 @@ window.DATA = {
    "links": []
   },
   {
-   "url": "https://note.com/machirupo/n/n3596665c7c3d",
-   "title": "川西のレポーターコミュニティ「マチルポ」発足！",
-   "author": "machirupo",
-   "authorUrl": "https://note.com/machirupo",
-   "partial": false,
-   "authorName": "マチルポ in川西",
-   "authorIcon": "https://assets.st-note.com/production/uploads/images/337788975/profile_a0dcf367c503ea32da59cc87d35caf18.png?fit=bounds&format=jpeg&quality=85&width=330",
-   "image": "https://assets.st-note.com/production/uploads/images/347349365/rectangle_large_type_2_96b76e979ac499bdc0539a371cbbe716.jpeg?width=800",
-   "date": "2026-12-11T10:10:04+09:00",
-   "tags": [
-    "魅力",
-    "取材",
-    "川西市",
-    "マチルポ"
-   ],
-   "areas": [
-    "川西",
-    "能勢"
-   ],
-   "links": [
-    "kawanishi_machi"
-   ]
-  },
-  {
    "url": "https://note.com/withtomo/n/n1384dec4e0cb",
    "title": "「こいつ俺に似てきたな」と、息子が犬を見て言った",
    "author": "withtomo",
@@ -443,32 +392,6 @@ window.DATA = {
    "links": []
   },
   {
-   "url": "https://note.com/newborn2018/n/n68d602b485bf",
-   "title": "ステキ女子【142人目】松本有子",
-   "author": "newborn2018",
-   "authorUrl": "https://note.com/newborn2018",
-   "partial": false,
-   "authorName": "Newborn",
-   "authorIcon": "https://assets.st-note.com/production/uploads/images/341264281/profile_11102ae5643880b059f82e92a31f8c03.jpg?fit=bounds&format=jpeg&quality=85&width=330",
-   "image": "",
-   "date": "2026-12-09T09:27:12+09:00",
-   "tags": [
-    "阪神",
-    "兵庫県",
-    "コラボ",
-    "宝塚市",
-    "Newborn",
-    "lovehyogo",
-    "ステキ女子",
-    "MIXCAFE"
-   ],
-   "areas": [
-    "川西",
-    "宝塚"
-   ],
-   "links": []
-  },
-  {
    "url": "https://note.com/withtomo/n/na491830226cc",
    "title": "大切な人と生きていくとき、結婚という制度は何を守るんだろう",
    "author": "withtomo",
@@ -486,96 +409,6 @@ window.DATA = {
     "法律上"
    ],
    "areas": [],
-   "links": []
-  },
-  {
-   "url": "https://note.com/newborn2018/n/nbdf62df53952",
-   "title": "ステキ女子【139人目】山田詩乃(やまだ詩乃)",
-   "author": "newborn2018",
-   "authorUrl": "https://note.com/newborn2018",
-   "partial": false,
-   "authorName": "Newborn",
-   "authorIcon": "https://assets.st-note.com/production/uploads/images/341264281/profile_11102ae5643880b059f82e92a31f8c03.jpg?fit=bounds&format=jpeg&quality=85&width=330",
-   "image": "",
-   "date": "2026-12-08T07:26:29+09:00",
-   "tags": [
-    "阪神",
-    "兵庫県",
-    "宝塚市",
-    "Newborn",
-    "lovehyogo",
-    "ステキ女子"
-   ],
-   "areas": [
-    "川西",
-    "宝塚",
-    "豊中"
-   ],
-   "links": []
-  },
-  {
-   "url": "https://note.com/romeo321/n/nce91a814db97",
-   "title": "はじめまして",
-   "author": "romeo321",
-   "authorUrl": "https://note.com/romeo321",
-   "partial": false,
-   "authorName": "普門",
-   "authorIcon": "https://assets.st-note.com/production/uploads/images/340518426/profile_0793d43ef5d53b25691d04ebd0c46fe5.png?fit=bounds&format=jpeg&quality=85&width=330",
-   "image": "https://assets.st-note.com/production/uploads/images/349438274/rectangle_large_type_2_ad194bdb3a64fbc4188a3aafd6aa2fee.jpeg?width=800",
-   "date": "2026-11-25T13:58:42+09:00",
-   "tags": [
-    "仏教",
-    "川西市",
-    "坐禅会"
-   ],
-   "areas": [
-    "川西"
-   ],
-   "links": []
-  },
-  {
-   "url": "https://note.jcomdolocal.jp/n/nd38a580a839f",
-   "title": "防災士って何する人？ ～かわにし防災士の会の活動から見る地域防災～",
-   "author": "note.jcomdolocal.jp",
-   "authorUrl": "https://note.jcomdolocal.jp",
-   "partial": false,
-   "authorName": "J:COM地域取材ノート",
-   "authorIcon": "https://assets.st-note.com/production/uploads/images/125559669/profile_a921c9274097df86a885c9d3f76ebc92.png?fit=bounds&format=jpeg&quality=85&width=330",
-   "image": "https://assets.st-note.com/production/uploads/images/337124540/rectangle_large_type_2_edc9fbf240291323cb62c0dca61c02ee.jpeg?width=800",
-   "date": "2026-11-24T12:00:00+09:00",
-   "tags": [
-    "毎日note",
-    "安心",
-    "安全",
-    "防災",
-    "関西",
-    "避難",
-    "防災士",
-    "川西市",
-    "専門家の力で減災"
-   ],
-   "areas": [
-    "川西"
-   ],
-   "links": []
-  },
-  {
-   "url": "https://note.com/nishinoakihiro/n/nfeffb1342383",
-   "title": "帝国に挑む（3）~川西~",
-   "author": "nishinoakihiro",
-   "authorUrl": "https://note.com/nishinoakihiro",
-   "partial": false,
-   "authorName": "西野亮廣(キングコング)",
-   "authorIcon": "https://assets.st-note.com/production/uploads/images/88962136/profile_097ef2f19bfdb34347a2419d3d076124.png?fit=bounds&format=jpeg&quality=85&width=330",
-   "image": "https://assets.st-note.com/production/uploads/images/19915401/rectangle_large_type_2_056d46c28eb3bdb4c7c50d85caef6cd4.jpeg?width=800",
-   "date": "2020-02-25T00:33:04+09:00",
-   "tags": [
-    "日記"
-   ],
-   "areas": [
-    "川西",
-    "能勢"
-   ],
    "links": []
   }
  ]
