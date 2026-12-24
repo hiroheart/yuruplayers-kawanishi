@@ -2,6 +2,30 @@ window.DATA = {
  "magazine": "https://note.com/hiroheart/m/m86a3d97d435b",
  "articles": [
   {
+   "url": "https://note.com/hiroheart/n/n11222959736c",
+   "title": "まとまっていない話を持って行ったら、言葉が見えてきた｜マチノマ「なんでも相談会」体験記",
+   "author": "hiroheart",
+   "authorUrl": "https://note.com/hiroheart",
+   "partial": false,
+   "authorName": "よこひろ（yokohiro）",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/251920534/profile_abad6b0b460c9c5985ea25cb450a4637.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/354686389/rectangle_large_type_2_6e69125cf6d92f555eb9232dffb1d2db.png?width=800",
+   "date": "2026-12-24T18:51:53+09:00",
+   "tags": [
+    "やってみた",
+    "相談",
+    "体験記",
+    "川西市",
+    "マチノマ"
+   ],
+   "areas": [
+    "川西"
+   ],
+   "links": [
+    "ande2019"
+   ]
+  },
+  {
    "url": "https://note.com/kyuukyuutai/n/n7e71382eb021",
    "title": "5つの原則",
    "author": "kyuukyuutai",
@@ -150,6 +174,23 @@ window.DATA = {
    "areas": [
     "川西"
    ],
+   "links": []
+  },
+  {
+   "url": "https://note.com/chika_o50/n/ne2f9aca87bfc",
+   "title": "2026年の振り返り",
+   "author": "chika_o50",
+   "authorUrl": "https://note.com/chika_o50",
+   "partial": false,
+   "authorName": "たけなかちか/しらんけど書房",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/316844138/profile_46159f727268e3bd89844069e3a2f0d2.png?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/353176127/rectangle_large_type_2_9b9e446b623e6b405896e492377aeeaf.jpg?width=800",
+   "date": "2026-12-21T15:54:59+09:00",
+   "tags": [
+    "2026年の振り返り",
+    "2027年に向けて"
+   ],
+   "areas": [],
    "links": []
   },
   {
