@@ -2,6 +2,57 @@ window.DATA = {
  "magazine": "https://note.com/hiroheart/m/m86a3d97d435b",
  "articles": [
   {
+   "url": "https://note.com/kyuukyuutai/n/n7e71382eb021",
+   "title": "5つの原則",
+   "author": "kyuukyuutai",
+   "authorUrl": "https://note.com/kyuukyuutai",
+   "partial": false,
+   "authorName": "Community Ambulance",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/353665479/profile_729258d4b847e75412164a0986ace0bb.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/354764415/rectangle_large_type_2_64cc13280402ffdd3496cf592c8a7c75.png?width=800",
+   "date": "2026-12-24T12:34:37+09:00",
+   "tags": [
+    "防災",
+    "地域医療",
+    "クリスマスイブ",
+    "川西市",
+    "救急医療",
+    "猪名川町",
+    "5つの原則",
+    "コミュニティ救急車"
+   ],
+   "areas": [
+    "川西",
+    "猪名川"
+   ],
+   "links": []
+  },
+  {
+   "url": "https://note.com/nagichan2000/n/n332edeb874a9",
+   "title": "同じものを撮っても、写真はみんな違う。「かわいい」を切り撮る時間。",
+   "author": "nagichan2000",
+   "authorUrl": "https://note.com/nagichan2000",
+   "partial": false,
+   "authorName": "なぎちゃん✤発達障害特化型親子カウンセラー",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/126181525/profile_f3dfbe75b6dfdf44e118a226226b34b6.png?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/352740660/rectangle_large_type_2_54ef8f1c0440f3ae309673d7c05132f2.jpeg?width=800",
+   "date": "2026-12-24T07:07:25+09:00",
+   "tags": [
+    "イベントレポ",
+    "2026年の振り返り",
+    "川西市",
+    "迷えるママの味方",
+    "街ぐるみの子育て",
+    "カメラ部",
+    "かわいいをきり撮る",
+    "スマホカメラレッスン"
+   ],
+   "areas": [
+    "川西"
+   ],
+   "links": []
+  },
+  {
    "url": "https://note.com/kawa_matching/n/n3059714660ad",
    "title": "マッチング事例【009】ボードゲーム体験会で、マッチング！",
    "author": "kawa_matching",
