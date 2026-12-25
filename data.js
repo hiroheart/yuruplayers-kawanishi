@@ -2,6 +2,51 @@ window.DATA = {
  "magazine": "https://note.com/hiroheart/m/m86a3d97d435b",
  "articles": [
   {
+   "url": "https://note.com/kyuukyuutai/n/n21c946c7f45b",
+   "title": "私たちの基本理念①「人道（Humanity）」",
+   "author": "kyuukyuutai",
+   "authorUrl": "https://note.com/kyuukyuutai",
+   "partial": false,
+   "authorName": "Community Ambulance",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/353665479/profile_729258d4b847e75412164a0986ace0bb.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/355324234/rectangle_large_type_2_efbccb59b8d684953e9cfb6735eb9133.jpeg?width=800",
+   "date": "2026-12-25T12:29:54+09:00",
+   "tags": [
+    "助け合い",
+    "川西市",
+    "地域共生",
+    "人道",
+    "CommunityAmbulance"
+   ],
+   "areas": [
+    "川西"
+   ],
+   "links": []
+  },
+  {
+   "url": "https://note.com/withtomo/n/n76c93ad4d414",
+   "title": "リーダー教育は、どれほど必要なのか。",
+   "author": "withtomo",
+   "authorUrl": "https://note.com/withtomo",
+   "partial": false,
+   "authorName": "文（Tomo）",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/249526346/profile_602e30cdc2faae49e7b1217d974552c4.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/354926723/rectangle_large_type_2_8b5f75079ad2204c0fac591c48db042f.png?width=800",
+   "date": "2026-12-25T08:07:32+09:00",
+   "tags": [
+    "教育",
+    "経営",
+    "リーダーシップ",
+    "人材育成",
+    "主体性",
+    "組織マネジメント",
+    "アントレプレナーシップ教育",
+    "地域まるごとキャンパス"
+   ],
+   "areas": [],
+   "links": []
+  },
+  {
    "url": "https://note.com/hiroheart/n/n11222959736c",
    "title": "まとまっていない話を持って行ったら、言葉が見えてきた｜マチノマ「なんでも相談会」体験記",
    "author": "hiroheart",
