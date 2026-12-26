@@ -2,6 +2,52 @@ window.DATA = {
  "magazine": "https://note.com/hiroheart/m/m86a3d97d435b",
  "articles": [
   {
+   "url": "https://note.com/a2ma4ge/n/na87bb67d7e67",
+   "title": "ご年輩の文章力と若者の発信力を融合させるメディアの話",
+   "author": "a2ma4ge",
+   "authorUrl": "https://note.com/a2ma4ge",
+   "partial": false,
+   "authorName": "あずま　茂泰",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/288951291/profile_948ad540d00ef899f86ffdd7d4b09806.png?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/355871146/rectangle_large_type_2_933f9c2e70daa8ed75eefc8abb626c01.jpg?width=800",
+   "date": "2026-12-26T11:30:28+09:00",
+   "tags": [
+    "情報",
+    "メディア",
+    "世代",
+    "川西市",
+    "川西図鑑"
+   ],
+   "areas": [
+    "川西"
+   ],
+   "links": [
+    "kawanishi_machi"
+   ]
+  },
+  {
+   "url": "https://note.com/nagichan2000/n/nba43a00d078e",
+   "title": "こどもの成長を、こんなにも長く見守ってくれる教室。",
+   "author": "nagichan2000",
+   "authorUrl": "https://note.com/nagichan2000",
+   "partial": false,
+   "authorName": "なぎちゃん✤発達障害特化型親子カウンセラー",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/126181525/profile_f3dfbe75b6dfdf44e118a226226b34b6.png?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/352748743/rectangle_large_type_2_8ffbfacc8ede3434f929c8125d65374c.jpeg?width=800",
+   "date": "2026-12-26T06:54:08+09:00",
+   "tags": [
+    "プログラミング",
+    "2026年の振り返り",
+    "川西市",
+    "迷えるママの味方",
+    "街ぐるみの子育て"
+   ],
+   "areas": [
+    "川西"
+   ],
+   "links": []
+  },
+  {
    "url": "https://note.com/kyuukyuutai/n/n21c946c7f45b",
    "title": "私たちの基本理念①「人道（Humanity）」",
    "author": "kyuukyuutai",
@@ -577,6 +623,56 @@ window.DATA = {
     "チワックス"
    ],
    "areas": [],
+   "links": []
+  },
+  {
+   "url": "https://note.com/newborn2018/n/n7ee3a2ced6e8",
+   "title": "ステキ女子【169人目】山近 彩果 (やまちか さえか)",
+   "author": "newborn2018",
+   "authorUrl": "https://note.com/newborn2018",
+   "partial": false,
+   "authorName": "Newborn",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/341264281/profile_11102ae5643880b059f82e92a31f8c03.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/347833570/rectangle_large_type_2_ed0e6862339a38efed17f8ba5b7657ed.jpeg?width=800",
+   "date": "2026-12-11T07:05:50+09:00",
+   "tags": [
+    "健康",
+    "運動",
+    "ピラティス",
+    "阪神",
+    "兵庫県",
+    "宝塚市",
+    "Newborn",
+    "ステキ女子"
+   ],
+   "areas": [
+    "宝塚"
+   ],
+   "links": []
+  },
+  {
+   "url": "https://note.com/newborn2018/n/nd9a76f9f3428",
+   "title": "ステキ女子【163人目】太田悠子",
+   "author": "newborn2018",
+   "authorUrl": "https://note.com/newborn2018",
+   "partial": false,
+   "authorName": "Newborn",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/341264281/profile_11102ae5643880b059f82e92a31f8c03.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "",
+   "date": "2026-12-10T07:25:35+09:00",
+   "tags": [
+    "阪神",
+    "兵庫県",
+    "川西市",
+    "宝塚市",
+    "Newborn",
+    "lovehyogo",
+    "ステキ女子"
+   ],
+   "areas": [
+    "川西",
+    "宝塚"
+   ],
    "links": []
   },
   {
