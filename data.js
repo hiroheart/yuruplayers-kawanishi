@@ -2,6 +2,29 @@ window.DATA = {
  "magazine": "https://note.com/hiroheart/m/m86a3d97d435b",
  "articles": [
   {
+   "url": "https://note.com/kyuukyuutai/n/n4bdd53d67842",
+   "title": "初雪",
+   "author": "kyuukyuutai",
+   "authorUrl": "https://note.com/kyuukyuutai",
+   "partial": false,
+   "authorName": "Community Ambulance",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/353665479/profile_729258d4b847e75412164a0986ace0bb.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/356048812/rectangle_large_type_2_7dc9ad2b07e8ee6443f126e1b17e0180.png?width=800",
+   "date": "2026-12-26T17:25:51+09:00",
+   "tags": [
+    "地域活動",
+    "雪景色",
+    "雪だるま",
+    "初雪",
+    "川西市",
+    "コミュニティ救急車"
+   ],
+   "areas": [
+    "川西"
+   ],
+   "links": []
+  },
+  {
    "url": "https://note.com/a2ma4ge/n/na87bb67d7e67",
    "title": "ご年輩の文章力と若者の発信力を融合させるメディアの話",
    "author": "a2ma4ge",
