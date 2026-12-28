@@ -699,6 +699,56 @@ window.DATA = {
    "links": []
   },
   {
+   "url": "https://note.com/newborn2018/n/n5d153ea5d414",
+   "title": "ステキ女子【153人目】曽根杏雪（きょうせつ）",
+   "author": "newborn2018",
+   "authorUrl": "https://note.com/newborn2018",
+   "partial": false,
+   "authorName": "Newborn",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/341264281/profile_11102ae5643880b059f82e92a31f8c03.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "",
+   "date": "2026-12-10T07:22:04+09:00",
+   "tags": [
+    "阪神",
+    "書道",
+    "兵庫県",
+    "伝統文化",
+    "宝塚市",
+    "Newborn",
+    "lovehyogo",
+    "ステキ女子"
+   ],
+   "areas": [
+    "川西",
+    "宝塚"
+   ],
+   "links": []
+  },
+  {
+   "url": "https://note.com/newborn2018/n/n86352943d923",
+   "title": "ステキ女子【147人目】nami（是永七海）",
+   "author": "newborn2018",
+   "authorUrl": "https://note.com/newborn2018",
+   "partial": false,
+   "authorName": "Newborn",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/341264281/profile_11102ae5643880b059f82e92a31f8c03.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "",
+   "date": "2026-12-09T09:28:45+09:00",
+   "tags": [
+    "阪神",
+    "兵庫県",
+    "宝塚市",
+    "Newborn",
+    "lovehyogo",
+    "ステキ女子",
+    "オカンバレエ"
+   ],
+   "areas": [
+    "宝塚"
+   ],
+   "links": []
+  },
+  {
    "url": "https://note.com/newborn2018/n/n68d602b485bf",
    "title": "ステキ女子【142人目】松本有子",
    "author": "newborn2018",
