@@ -2,6 +2,28 @@ window.DATA = {
  "magazine": "https://note.com/hiroheart/m/m86a3d97d435b",
  "articles": [
   {
+   "url": "https://note.com/hide_0913/n/ne3c127b1022d",
+   "title": "1年を振り返って、体に「お疲れさま」を言える人ほど変わります",
+   "author": "hide_0913",
+   "authorUrl": "https://note.com/hide_0913",
+   "partial": false,
+   "authorName": "高木秀彰｜川西市のパーソナルトレーナー",
+   "authorIcon": "https://d2l930y2yx77uc.cloudfront.net/assets/default/default_profile_1-9b784003abbac36db44620c7f48629787caea4d53ae4e4f1b710aed18e204e23.png",
+   "image": "https://assets.st-note.com/production/uploads/images/357320878/rectangle_large_type_2_574678c6b34a0ee07646fd3e5ce7b994.jpeg?width=800",
+   "date": "2026-12-28T20:36:22+09:00",
+   "tags": [
+    "ダイエット",
+    "年末年始",
+    "パーソナルトレーニング",
+    "姿勢改善",
+    "川西市"
+   ],
+   "areas": [
+    "川西"
+   ],
+   "links": []
+  },
+  {
    "url": "https://note.com/kyuukyuutai/n/n4bdd53d67842",
    "title": "初雪",
    "author": "kyuukyuutai",
@@ -544,6 +566,29 @@ window.DATA = {
    "links": []
   },
   {
+   "url": "https://note.com/chika_o50/n/n9882441aa219",
+   "title": "川西市でZINE雑談会開催しました",
+   "author": "chika_o50",
+   "authorUrl": "https://note.com/chika_o50",
+   "partial": false,
+   "authorName": "たけなかちか/しらんけど書房",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/316844138/profile_46159f727268e3bd89844069e3a2f0d2.png?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/350067691/rectangle_large_type_2_847d47c248bbee0670a0ab6c37dd781e.jpg?width=800",
+   "date": "2026-12-15T21:19:53+09:00",
+   "tags": [
+    "イベント",
+    "zine",
+    "川西市",
+    "情報交換",
+    "マチノマ"
+   ],
+   "areas": [
+    "川西",
+    "能勢"
+   ],
+   "links": []
+  },
+  {
    "url": "https://note.com/withtomo/n/ncfab30e64832",
    "title": "映画『A.I.』、25年ぶりに改めて観て、そもそも人はなぜ経験する必要があるのだろうと思った。",
    "author": "withtomo",
@@ -816,6 +861,26 @@ window.DATA = {
     "川西",
     "宝塚",
     "豊中"
+   ],
+   "links": []
+  },
+  {
+   "url": "https://note.com/jhfi/n/nbe4e712e4605",
+   "title": "【兵庫・川西市】売上447.2億円に対し最終4.7億円の黒字｜第二協立病院（協和会）の決算書",
+   "author": "jhfi",
+   "authorUrl": "https://note.com/jhfi",
+   "partial": false,
+   "authorName": "あの病院の経営状況をわかりやすく解説します",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/307376730/profile_24ff06911cf806ea2e5afa6dc91b342c.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/344283502/rectangle_large_type_2_d6b828f861f31fe6c356e7f8f64afe0b.jpeg?width=800",
+   "date": "2026-12-03T21:05:11+09:00",
+   "tags": [
+    "病院",
+    "病院経営",
+    "赤字病院"
+   ],
+   "areas": [
+    "川西"
    ],
    "links": []
   },
