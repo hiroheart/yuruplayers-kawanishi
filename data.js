@@ -2,6 +2,77 @@ window.DATA = {
  "magazine": "https://note.com/hiroheart/m/m86a3d97d435b",
  "articles": [
   {
+   "url": "https://note.com/hiroheart/n/n26b47cfae1ac",
+   "title": "場づくりは、ハードよりソフトか ｜ マチノマ「ヨルノマ」参加記",
+   "author": "hiroheart",
+   "authorUrl": "https://note.com/hiroheart",
+   "partial": false,
+   "authorName": "よこひろ（yokohiro）",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/251920534/profile_abad6b0b460c9c5985ea25cb450a4637.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/357889356/rectangle_large_type_2_38a38f64087f1134ca599febae3d2845.png?width=800",
+   "date": "2026-12-29T23:56:54+09:00",
+   "tags": [
+    "年末の過ごし方",
+    "コミュニティ運営",
+    "川西市",
+    "ATOMica",
+    "マチノマ",
+    "ヨルノマ"
+   ],
+   "areas": [
+    "川西",
+    "北摂"
+   ],
+   "links": []
+  },
+  {
+   "url": "https://note.com/nagichan2000/n/nfccd2dd2afe2",
+   "title": "「家族仲がいいね！」と言われるわが家。カラオケにも表れる、家族との向き合い方",
+   "author": "nagichan2000",
+   "authorUrl": "https://note.com/nagichan2000",
+   "partial": false,
+   "authorName": "なぎちゃん✤発達障害特化型親子カウンセラー",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/126181525/profile_f3dfbe75b6dfdf44e118a226226b34b6.png?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/355277146/rectangle_large_type_2_77aa6a2d244871dab1907ce932c26afd.jpeg?width=800",
+   "date": "2026-12-29T21:04:16+09:00",
+   "tags": [
+    "家族",
+    "発達障害",
+    "カラオケ",
+    "2026年の振り返り",
+    "わが家がくれる力",
+    "家庭療育",
+    "迷えるママの味方",
+    "街ぐるみの子育て",
+    "発達凸凹ちゃん",
+    "凸凹ちゃん"
+   ],
+   "areas": [],
+   "links": []
+  },
+  {
+   "url": "https://note.com/withtomo/n/n5e82eeaf2d35",
+   "title": "給料が同じでも、あなたは管理職になりたいですか。",
+   "author": "withtomo",
+   "authorUrl": "https://note.com/withtomo",
+   "partial": false,
+   "authorName": "文（Tomo）",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/249526346/profile_602e30cdc2faae49e7b1217d974552c4.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/357924428/rectangle_large_type_2_8eb802c0e8f509f2515ac6e8be351685.png?width=800",
+   "date": "2026-12-29T20:45:54+09:00",
+   "tags": [
+    "教育",
+    "キャリア",
+    "人材育成",
+    "人事評価",
+    "経営学",
+    "アントレプレナーシップ教育",
+    "地域まるごとキャンパス"
+   ],
+   "areas": [],
+   "links": []
+  },
+  {
    "url": "https://note.com/mft_lifelab/n/n792fb935b477",
    "title": "2027年のお口育て｜神戸・川西教室と駅前ピクニックマルシェ",
    "author": "mft_lifelab",
@@ -95,6 +166,29 @@ window.DATA = {
    ],
    "areas": [
     "川西"
+   ],
+   "links": []
+  },
+  {
+   "url": "https://note.com/machirupo/n/n7c6983d0b295",
+   "title": "人も街も　楽しいが集まる　川西駅前ピクニックマルシェ",
+   "author": "machirupo",
+   "authorUrl": "https://note.com/machirupo",
+   "partial": false,
+   "authorName": "マチルポ in川西",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/337788975/profile_a0dcf367c503ea32da59cc87d35caf18.png?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/347057330/rectangle_large_type_2_24277f8972d37d17c5c3145a77bf70ef.jpeg?width=800",
+   "date": "2026-12-28T10:49:05+09:00",
+   "tags": [
+    "音楽",
+    "イベント",
+    "ステージ",
+    "川西",
+    "ピクニックマルシェ"
+   ],
+   "areas": [
+    "川西",
+    "能勢"
    ],
    "links": []
   },
