@@ -2,6 +2,33 @@ window.DATA = {
  "magazine": "https://note.com/hiroheart/m/m86a3d97d435b",
  "articles": [
   {
+   "url": "https://note.com/hiroheart/n/n39580b79ebe7",
+   "title": "【開催報告】「書けなかった手帳」、どうする？ まちAi部「手帖紙モノ雑談会」をマチノマで開きました",
+   "author": "hiroheart",
+   "authorUrl": "https://note.com/hiroheart",
+   "partial": false,
+   "authorName": "よこひろ（yokohiro）",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/251920534/profile_abad6b0b460c9c5985ea25cb450a4637.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/358132977/rectangle_large_type_2_73e217b345130ebbc7640624497ed543.png?width=800",
+   "date": "2026-12-30T21:19:02+09:00",
+   "tags": [
+    "まちAi部",
+    "手帳",
+    "ノート術",
+    "ジャーナリング",
+    "川西市",
+    "マチノマ",
+    "開催報告",
+    "やってみた",
+    "2026年の振り返り",
+    "雑談会"
+   ],
+   "areas": [
+    "川西"
+   ],
+   "links": []
+  },
+  {
    "url": "https://note.com/hiroheart/n/n26b47cfae1ac",
    "title": "場づくりは、ハードよりソフトか ｜ マチノマ「ヨルノマ」参加記",
    "author": "hiroheart",
