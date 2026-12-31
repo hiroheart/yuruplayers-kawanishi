@@ -2,6 +2,27 @@ window.DATA = {
  "magazine": "https://note.com/hiroheart/m/m86a3d97d435b",
  "articles": [
   {
+   "url": "https://note.com/cajon_takuto/n/n9f0048b0d3d4",
+   "title": "好奇心が踊り出すまち#3～「こどもは踊る」の取り組みについて～",
+   "author": "cajon_takuto",
+   "authorUrl": "https://note.com/cajon_takuto",
+   "partial": false,
+   "authorName": "カホン奏者 中山拓人",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/206950473/profile_793a8e7be8973daab82fce02fa0402f2.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/359218481/rectangle_large_type_2_ad1c6ab4d8f876d238de25dba1525885.png?width=800",
+   "date": "2026-12-31T21:05:36+09:00",
+   "tags": [
+    "音楽",
+    "地域",
+    "アートを楽しむ",
+    "楽器"
+   ],
+   "areas": [
+    "川西"
+   ],
+   "links": []
+  },
+  {
    "url": "https://note.com/hiroheart/n/n3feb8cdc814e",
    "title": "滑った告知も、お一人の説明会も。2026年を月ごとに振り返ります",
    "author": "hiroheart",
