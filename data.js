@@ -2,6 +2,30 @@ window.DATA = {
  "magazine": "https://note.com/hiroheart/m/m86a3d97d435b",
  "articles": [
   {
+   "url": "https://note.com/nagichan2000/n/n8a3bf4525efe",
+   "title": "一枚の写真がつないでくれたご縁。リラさんとの出会い",
+   "author": "nagichan2000",
+   "authorUrl": "https://note.com/nagichan2000",
+   "partial": false,
+   "authorName": "なぎちゃん✤発達障害特化型親子カウンセラー",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/126181525/profile_f3dfbe75b6dfdf44e118a226226b34b6.png?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/355873314/rectangle_large_type_2_da9e177964d5db745d6faf9a74b9ece3.jpeg?width=800",
+   "date": "2026-12-31T23:48:33+09:00",
+   "tags": [
+    "2026年の振り返り",
+    "フォトグラファー",
+    "迷えるママの味方",
+    "Newborn",
+    "街ぐるみの子育て",
+    "ステキ女子",
+    "かわいいは作れる"
+   ],
+   "areas": [],
+   "links": [
+    "newborn2018"
+   ]
+  },
+  {
    "url": "https://note.com/cajon_takuto/n/n9f0048b0d3d4",
    "title": "好奇心が踊り出すまち#3～「こどもは踊る」の取り組みについて～",
    "author": "cajon_takuto",
