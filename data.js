@@ -2,6 +2,33 @@ window.DATA = {
  "magazine": "https://note.com/hiroheart/m/m86a3d97d435b",
  "articles": [
   {
+   "url": "https://note.com/hiroheart/n/n3feb8cdc814e",
+   "title": "滑った告知も、お一人の説明会も。2026年を月ごとに振り返ります",
+   "author": "hiroheart",
+   "authorUrl": "https://note.com/hiroheart",
+   "partial": false,
+   "authorName": "よこひろ（yokohiro）",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/251920534/profile_abad6b0b460c9c5985ea25cb450a4637.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/358960606/rectangle_large_type_2_f2e9c9a125939943d1a52afa0b5f5cae.png?width=800",
+   "date": "2026-12-31T13:56:07+09:00",
+   "tags": [
+    "年末の過ごし方",
+    "2026年の振り返り",
+    "AIで広がった2026",
+    "川西市",
+    "経験から学ぶ",
+    "まちAi部",
+    "note21日チャレンジ"
+   ],
+   "areas": [
+    "川西"
+   ],
+   "links": [
+    "kawa_matching",
+    "wrap_up"
+   ]
+  },
+  {
    "url": "https://note.com/hiroheart/n/n39580b79ebe7",
    "title": "【開催報告】「書けなかった手帳」、どうする？ まちAi部「手帖紙モノ雑談会」をマチノマで開きました",
    "author": "hiroheart",
