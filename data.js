@@ -2,6 +2,44 @@ window.DATA = {
  "magazine": "https://note.com/hiroheart/m/m86a3d97d435b",
  "articles": [
   {
+   "url": "https://note.com/nagichan2000/n/nf614f8739784",
+   "title": "一度参加して終わりじゃない。少しずつ「できる」が増えていくCanva部",
+   "author": "nagichan2000",
+   "authorUrl": "https://note.com/nagichan2000",
+   "partial": false,
+   "authorName": "なぎちゃん✤発達障害特化型親子カウンセラー",
+   "authorIcon": "https://assets.st-note.com/production/uploads/images/126181525/profile_f3dfbe75b6dfdf44e118a226226b34b6.png?fit=bounds&format=jpeg&quality=85&width=330",
+   "image": "https://assets.st-note.com/production/uploads/images/355865420/rectangle_large_type_2_eec59cfa97856c28743abece8d0f5f7e.jpeg?width=800",
+   "date": "2027-01-01T19:13:01+09:00",
+   "tags": [
+    "canva",
+    "2026年の振り返り",
+    "canva活用",
+    "Canva仲間と繋がりたい",
+    "迷えるママの味方",
+    "街ぐるみの子育て",
+    "大人の部活動",
+    "かわいいは作れる",
+    "Canva部"
+   ],
+   "areas": [],
+   "links": []
+  },
+  {
+   "url": "https://note.com/kokoroya_unwind/n/n7d2b788b6a2f",
+   "title": "1月予定",
+   "author": "kokoroya_unwind",
+   "authorUrl": "https://note.com/kokoroya_unwind",
+   "partial": false,
+   "authorName": "心家（川西市居場所作り）",
+   "authorIcon": "https://d2l930y2yx77uc.cloudfront.net/assets/default/default_profile_2-5375e0fe14f8f6451ac8859ef34c1b34d978cfaec6bf1222d0655ad5412d97f6.png",
+   "image": "https://assets.st-note.com/production/uploads/images/359771572/rectangle_large_type_2_7c71f6ab475596b23f6dc0aa005b65b8.jpeg?width=800",
+   "date": "2027-01-01T15:36:18+09:00",
+   "tags": [],
+   "areas": [],
+   "links": []
+  },
+  {
    "url": "https://note.com/nagichan2000/n/n8a3bf4525efe",
    "title": "一枚の写真がつないでくれたご縁。リラさんとの出会い",
    "author": "nagichan2000",
